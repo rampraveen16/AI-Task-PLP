@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Tailwind only emits theme variables that something references. useColumnCount reads
+   --breakpoint-sm/md/lg from :root, so reference them here to keep them in the output. */
+:root {
+  --grid-breakpoints: var(--breakpoint-sm) var(--breakpoint-md) var(--breakpoint-lg);
+}
